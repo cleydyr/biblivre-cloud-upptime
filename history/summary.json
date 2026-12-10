@@ -24,10 +24,10 @@
     "url": "https://releiturape.biblivre.cloud",
     "icon": "https://icons.duckduckgo.com/ip3/releiturape.biblivre.cloud.ico",
     "slug": "releitura-pernambuco",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1244,
@@ -35,7 +35,9 @@
     "timeWeek": 530,
     "timeMonth": 524,
     "timeYear": 1244,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-10": 1
+    }
   },
   {
     "name": "Biblioteca Municipal Celso Brant",
